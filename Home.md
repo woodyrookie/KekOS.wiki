@@ -6,6 +6,6 @@
 ## En que wea de lenguaje se programo?
 **en lua de opencomputrs mod 1.12.2**
 
-## esta wiki te guiara a travez de tutoriales de video y texto para usar KekOs : D :bread: !!
+## esta wiki te guiara a travez de tutoriales de video y texto para usar KekOs :bread: !!
 
 # CREDITOS A detergentexddd y keqing9093 EN DISCORD
